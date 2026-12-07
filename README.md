@@ -7,10 +7,7 @@
 Building AI-native products, agentic workflows, and scalable web systems.
 *Code with soul. Ship with speed.*
 
-[![Website](https://img.shields.io/badge/devreondevs.com-000000?style=for-the-badge)](https://devreondevs.com)
-[![X](https://img.shields.io/badge/X-@udit0327-000000?style=for-the-badge)](https://x.com/udit0327)
-[![Instagram](https://img.shields.io/badge/Instagram-@_udit.764-E4405F?style=for-the-badge)](https://instagram.com/_udit.764)
-[![Email](https://img.shields.io/badge/Email-uditraj286@gmail.com-D14836?style=for-the-badge)](mailto:uditraj286@gmail.com)
+[**Website**](https://devreondevs.com) · [**X**](https://x.com/udit0327) · [**Instagram**](https://instagram.com/iamudit.11) · [**Email**](mailto:uditraj286@gmail.com)
 
 </div>
 
@@ -107,12 +104,9 @@ I treat coding agents as a core part of the engineering stack. The goal is faste
 
 **AI and Data**
 
-<img src="https://skillicons.dev/icons?i=numpy,sklearn&theme=dark" />
+<img src="https://skillicons.dev/icons?i=py,sklearn&theme=dark" />
 
-![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge)
-![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge)
+`Claude Code` · `OpenAI Codex` · `Gemini API` · `MCP` · `Subagents` · `Skills` · `Evals`
 
 ---
 
@@ -128,9 +122,6 @@ I treat coding agents as a core part of the engineering stack. The goal is faste
 ## GitHub Stats
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=uditraj286&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uditraj286&theme=github_dark&hide_border=true&layout=compact" />
 
 <img src="https://streak-stats.demolab.com/?user=uditraj286&theme=github-dark-blue&hide_border=true" />
 
