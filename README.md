@@ -1,4 +1,4 @@
-<div align="center">
+x<div align="center">
 
 # Udit Raj
 
@@ -10,7 +10,7 @@ Building AI-native products, agentic workflows, and scalable web systems.
 <a href="https://devreondevs.com"><img src="https://api.iconify.design/ri/global-line.svg?color=%2358a6ff&height=32" alt="Website" height="32" /></a>&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/uditraj286"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/ri/github-fill.svg?color=%23ffffff&height=32"><img src="https://api.iconify.design/ri/github-fill.svg?color=%23000000&height=32" alt="GitHub" height="32" /></picture></a>&nbsp;&nbsp;&nbsp;
 <a href="https://x.com/udit0327"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/ri/twitter-x-fill.svg?color=%23ffffff&height=32"><img src="https://api.iconify.design/ri/twitter-x-fill.svg?color=%23000000&height=32" alt="X" height="32" /></picture></a>&nbsp;&nbsp;&nbsp;
-<a href="https://instagram.com/iamudit.11"><img src="https://api.iconify.design/logos/instagram-icon.svg?height=32" alt="Instagram" height="32" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://instagram.com/iamudit.11"><img src="assets/instagram.svg" alt="Instagram" height="30" /></a>&nbsp;&nbsp;&nbsp;
 <a href="mailto:uditraj286@gmail.com"><img src="https://api.iconify.design/logos/google-gmail.svg?height=32" alt="Gmail" height="32" /></a>
 
 </div>
@@ -110,9 +110,9 @@ I treat coding agents as a core part of the engineering stack. The goal is faste
 
 <img src="https://skillicons.dev/icons?i=py,sklearn&theme=dark" />
 
-<img src="https://api.iconify.design/ri/claude-fill.svg?color=%23D97757&height=20" height="20" alt="" /> **Claude Code** &nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/ri/openai-fill.svg?color=%23ffffff&height=20"><img src="https://api.iconify.design/ri/openai-fill.svg?color=%23000000&height=20" height="20" alt="" /></picture> **OpenAI Codex** &nbsp;&nbsp;
-<img src="https://api.iconify.design/logos/google-gemini.svg?height=20" height="20" alt="" /> **Gemini API**
+<img src="https://api.iconify.design/ri/claude-fill.svg?color=%23D97757&height=26" height="26" align="absmiddle" alt="" /> **Claude Code** &nbsp;&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/ri/openai-fill.svg?color=%23ffffff&height=26"><img src="https://api.iconify.design/ri/openai-fill.svg?color=%23000000&height=26" height="26" align="absmiddle" alt="" /></picture> **OpenAI Codex** &nbsp;&nbsp;&nbsp;
+<img src="assets/gemini.svg" height="22" align="absmiddle" alt="" /> **Gemini API**
 
 `MCP` · `Subagents` · `Skills` · `Hooks` · `Evals`
 
